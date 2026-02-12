@@ -1,0 +1,33 @@
+# .NET 构建输出
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Visual Studio 临时文件
+.vs/
+_ReSharper*/
+*.csproj.user
+*.csproj.user.pre
+
+# NuGet 包
+packages/
+*.nupkg
+
+# 用户配置文件
+appsettings.Development.json
+config.json   # 如果你把本地配置放在了项目目录（应该避免，但以防万一）
+
+# 用户级 dotdoc-cn 数据目录（不应提交）
+%USERPROFILE%/.dotdoc-cn/
+
+# IDE 文件夹
+.idea/
+.vscode/
+
+# 其他
+*.swp
+*.swo
+*DS_Store
