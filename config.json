@@ -1,0 +1,7 @@
+{
+  "ai": {
+    "endpoint": "http://localhost:11434/v1",
+    "modelId": "llama3.2:latest", // 想换模型？改这里！llama3.2:latest，gemma3:4b
+    "timeoutSeconds": 60
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DotDocCN": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\wep\\source\\repos\\ConsoleApp2\\ConsoleApp2.csproj\""
+    }
+  }
+}
