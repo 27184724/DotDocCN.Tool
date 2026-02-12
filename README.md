@@ -10,7 +10,7 @@
 - 共享翻译索引，避免重复劳动。
 
 ## 安装
-```bash
+
 dotnet tool install --global DotDocCN.Tool
 
 ## 使用
